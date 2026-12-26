@@ -85,10 +85,9 @@ An overview of changes per release is available in the [Change Log]({{ site.gith
 
 ## Upcoming Features
 
-The next release [1.20](https://github.com/orgs/ezra-bible-app/projects/15) is planned for May 2026.
+Features planned for future releases:
 
-Planned features:
-
+* Share Bible navigation with compatible applications on the local network using BibleSync. BibleSync is not encrypted or authenticated, so use it only on a trusted network.
 * Render morphological info in word study panel.
 * Show number of occurrences per Strong's number in word study panel.
 * Integrate Vine's Expository Dictionary in word study panel.

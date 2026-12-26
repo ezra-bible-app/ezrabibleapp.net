@@ -68,7 +68,9 @@ An overview of changes per release is available in the [Change Log]({{ site.gith
 * Back up user data to Nextcloud.
 * Search modules by book and copy multiple verses from search results.
 * Select verses by long-press, open verse context in fullscreen panels, and use the book menu in empty tabs on mobile.
-* Configure additional SWORD repositories, use a Linux Flatpak package, and access the newly available Arabic locale.
+* Configure additional SWORD repositories.
+* Use the new Linux Flatpak package.
+* Use the newly available Arabic locale.
 
 <a name="installation"></a>
 

@@ -25,29 +25,6 @@ Ezra Bible App is a modern and user-friendly Bible app focussing on topical stud
   <img src="/assets/recordings/1.0.0_demo.gif">
 </div>
 
-<div class="feature-campaign-layout">
-  <div class="feature-campaign">
-    <p class="feature-campaign__eyebrow">Looking for beta testers</p>
-    <h2>Help test automatic commentary and dictionary translation</h2>
-    <p>
-      We are considering a new Ezra Bible App feature that would automatically translate commentary and dictionary content into your chosen user interface language when those resources are not available in your native language.
-    </p>
-    <p>
-      The sample shows English commentary module content translated into German. The idea is to use Google Cloud Translation, which means this feature would require internet access and access tokens provided through a separate service.
-    </p>
-    <p class="feature-campaign__cta">
-      Would you be interested in this feature and in beta testing it? Please join the <a href="https://github.com/ezra-bible-app/ezra-bible-app/discussions/1379">GitHub discussion about automatic translation beta testing</a>.
-    </p>
-  </div>
-
-  <figure class="feature-campaign__figure">
-    <img alt="Ezra Bible App commentary panel with English module content automatically translated into German" src="/assets/screenshots/commentary-auto-translation-german.png" />
-    <figcaption>
-      Example: commentary resources in English automatically translated to German in the commentary panel.
-    </figcaption>
-  </figure>
-</div>
-
 <a name="usage--howto--screenshots"></a>
 
 ## Usage / Howto / Screenshots
@@ -85,13 +62,13 @@ An overview of changes per release is available in the [Change Log]({{ site.gith
 
 ## Upcoming Features
 
-Features planned for future releases:
+### Ezra Bible App 1.21.0 — January 2027
 
-* Share Bible navigation with compatible applications on the local network using BibleSync. BibleSync is not encrypted or authenticated, so use it only on a trusted network.
-* Render morphological info in word study panel.
-* Show number of occurrences per Strong's number in word study panel.
-* Integrate Vine's Expository Dictionary in word study panel.
-* Allow editing/configuration of additional SWORD repositories.
+* Share Bible navigation over trusted local networks with BibleSync.
+* Back up user data to Nextcloud.
+* Search modules by book and copy multiple verses from search results.
+* Select verses by long-press, open verse context in fullscreen panels, and use the book menu in empty tabs on mobile.
+* Configure additional SWORD repositories, use a Linux Flatpak package, and switch to the Arabic interface.
 
 <a name="installation"></a>
 
@@ -103,7 +80,7 @@ The latest installation packages for Windows, macOS and Linux can be found on [G
 <a name="discussions"></a>
 
 ## Discussions on GitHub
-To give feedback and discuss about Ezra Bible App feel free to participate in the [discussions on GitHub]({{ site.github.repository_url }}/discussions). If you are interested in the proposed automatic translation feature for commentary and dictionary resources, please join the [beta testing discussion](https://github.com/ezra-bible-app/ezra-bible-app/discussions/1379).
+To give feedback and discuss about Ezra Bible App feel free to participate in the [discussions on GitHub]({{ site.github.repository_url }}/discussions).
 
 ## Issues
 To file issues (bug reports, feature requests, etc.) please use the Github issue system.
